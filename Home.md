@@ -1,5 +1,12 @@
 Welcome to the my-maven-repo wiki!
 
+
+mvn clean package
 ![image](https://github.com/user-attachments/assets/c47a547a-ccad-4c58-aa8c-787d5c8e86d1)
 
-![image](https://github.com/user-attachments/assets/2be956c3-e43a-4293-9849-b36b2acb6dec)
+docker build
+
+![image](https://github.com/user-attachments/assets/a7a2ef76-0fc9-4785-82a8-8fa110a1c8f7)
+
+
+
